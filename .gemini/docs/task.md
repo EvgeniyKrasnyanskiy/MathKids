@@ -1,0 +1,4 @@
+- [x] Создать CHANGELOG.md в h:\MathKids
+- [x] Скопировать Umnoshayka.apk в h:\MathKids
+- [/] Закоммитить CHANGELOG.md в h:\MathKids
+- [ ] Создать релиз на GitHub (gh release create) и прикрепить APK
